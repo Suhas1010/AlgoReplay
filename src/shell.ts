@@ -5,12 +5,12 @@ export const page = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10151b">
   <meta name="description" content="A visual C++ practice lab for stacks, queues, binary trees, and step-by-step code tracing.">
-  <title>DSA Step Lab</title>
+  <title>AlgoReplay</title>
   <link rel="stylesheet" href="/assets/style.css">
   <script type="module" src="/assets/client.js"></script>
 </head>
 <body>
-  <div id="root"><p class="boot">Loading DSA Step Lab…</p></div>
-  <noscript>Enable JavaScript to use DSA Step Lab.</noscript>
+  <div id="root"><p class="boot">Loading AlgoReplay…</p></div>
+  <noscript>Enable JavaScript to use AlgoReplay.</noscript>
 </body>
 </html>`;

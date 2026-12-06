@@ -1,4 +1,4 @@
-# DSA Step Lab
+# AlgoReplay
 
 [Open the live visualizer](https://dsa-step-lab.vercel.app/)
 

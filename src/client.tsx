@@ -230,7 +230,7 @@ function App() {
   return <>
     <header className="topbar">
       <div className="topbar-inner">
-        <div className="brand"><span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>DSA Step Lab</div>
+        <div className="brand"><span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>AlgoReplay</div>
         <button className={`button top-action ${savedOpen ? 'pressed' : ''}`} onClick={() => void toggleSaved()} aria-expanded={savedOpen}>Saved runs</button>
       </div>
     </header>

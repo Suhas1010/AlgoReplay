@@ -7,5 +7,5 @@ const { values } = parseArgs({
 const host = values.host ?? process.env.HOST ?? '0.0.0.0';
 const port = Number(values.port ?? process.env.PORT ?? 3000);
 app.listen(port, host, () => {
-  console.log(`DSA Step Lab listening at http://${host}:${port}`);
+  console.log(`AlgoReplay listening at http://${host}:${port}`);
 });
