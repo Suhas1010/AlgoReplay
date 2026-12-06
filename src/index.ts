@@ -1,6 +1,6 @@
 import express from 'express';
 import { fileURLToPath } from 'node:url';
-import { createApp } from './app.js';
+import { createApp } from './create-app.js';
 import { postgresRunStore } from './database.js';
 
 const databaseUrl = process.env.DATABASE_URL ?? process.env.POSTGRES_URL;
