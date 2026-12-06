@@ -1,0 +1,40 @@
+{
+  "name": "dsa-step-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node --import tsx scripts/build.ts",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "start": "node --import tsx src/local.ts",
+    "dev": "npm run build && npm start",
+    "migrate": "node --import tsx scripts/migrate.ts"
+  },
+  "dependencies": {
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "express": "^5.1.0",
+    "JSCPP": "^2.0.9",
+    "pg": "^8.23.1",
+    "process": "^0.11.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stream-browserify": "^3.0.0",
+    "util": "^0.12.5"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@types/express": "^5.0.5",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
