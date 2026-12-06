@@ -39,8 +39,8 @@ function browserKey(token: string) {
   return createHash('sha256').update(token).digest('hex');
 }
 
-export function createApp(options: { store?: RunStore; assets?: express.RequestHandler } = {}) {
-  const { store, assets } = options;
+export function createApp(options: { store?: RunStore; assets?: express.RequestHandler; httpsOnlyCookies?: boolean } = {}) {
+  const { store, assets, httpsOnlyCookies } = options;
   const app = express();
   app.disable('x-powered-by');
   app.use((_req, res, next) => {
@@ -84,7 +84,7 @@ export function createApp(options: { store?: RunStore; assets?: express.RequestH
     if (!previousToken) {
       res.cookie(cookieName, token, {
         httpOnly: true, sameSite: 'strict', path: '/api',
-        secure: req.secure || process.env.VERCEL === '1',
+        secure: Boolean(httpsOnlyCookies) || req.secure || process.env.VERCEL === '1',
         maxAge: 180 * 24 * 60 * 60 * 1000,
       });
     }

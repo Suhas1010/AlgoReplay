@@ -4,3 +4,5 @@ dist/
 .env*
 public/assets/
 .vercel/
+
+worker/assets.generated.js
